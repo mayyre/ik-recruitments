@@ -1,0 +1,12 @@
+[flake8]
+max-line-length = 120
+exclude =
+    .git,
+    __pycache__,
+    backend/apps/core/migrations,
+    backend/staticfiles,
+    .venv,
+    venv,
+    env
+# Ignore a set of rules that are noisy for this codebase (migrations, long lines, test scaffolding)
+ignore = E203, W503, E402, E302, E501, F401, F841, E301, E305, W191, E303

@@ -1,0 +1,14 @@
+from django.contrib import admin
+from django.urls import include, path
+from django.http import HttpResponse
+
+
+def healthz(request):
+    return HttpResponse("ok")
+
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("api/", include("apps.core.urls")),
+    path("healthz/", healthz),
+]
